@@ -1,5 +1,5 @@
 import { Component, ChangeDetectionStrategy, inject, signal } from '@angular/core';
-import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
+import { FormBuilder, FormControl, ReactiveFormsModule, Validators } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 
 @Component({
@@ -146,7 +146,7 @@ export class RegistrationComponent {
     year: ['', Validators.required],
     performanceType: ['', Validators.required],
     performanceDescription: ['', Validators.required],
-    script: [null]
+    script: new FormControl<File | null>(null)
   });
 
   onFileChange(event: Event) {
@@ -165,7 +165,10 @@ export class RegistrationComponent {
       // For this example, we'll just log the form data.
       const formData = new FormData();
       Object.keys(this.registrationForm.controls).forEach(key => {
-        formData.append(key, this.registrationForm.get(key)!.value);
+        const control = this.registrationForm.get(key);
+        if (control) {
+          formData.append(key, control.value);
+        }
       });
 
       console.log('Form Submitted!', this.registrationForm.value);

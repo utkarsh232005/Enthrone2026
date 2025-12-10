@@ -1,5 +1,4 @@
 import { Component, ChangeDetectionStrategy, signal } from '@angular/core';
-import { ScrollAnimationDirective } from '../../directives/scroll-animation.directive';
 import { CommonModule } from '@angular/common';
 
 interface GalleryImage {
@@ -10,7 +9,7 @@ interface GalleryImage {
 @Component({
   selector: 'app-speakers',
   standalone: true,
-  imports: [ScrollAnimationDirective, CommonModule],
+  imports: [CommonModule],
   template: `
     <section id="gallery" class="py-24">
       <div class="container mx-auto px-4">
