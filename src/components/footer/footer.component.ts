@@ -8,9 +8,9 @@ import { Component, ChangeDetectionStrategy } from '@angular/core';
       <div class="container mx-auto px-6">
         <div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-8">
           <div>
-             <h4 class="font-bold text-3xl tracking-wider mb-2 text-white font-['Teko',_sans-serif]">ENTHRONE</h4>
+             <h4 class="font-bold text-3xl tracking-wider mb-2 text-white font-['Teko',_sans-serif]">ESS</h4>
              <div class="text-sm text-[var(--text-muted)]">
-               <span>&copy; {{ currentYear }} Electrolitz Society. All Rights Reserved.</span>
+               <span>&copy; {{ currentYear }} Electrolitz Students Society. All Rights Reserved.</span>
              </div>
           </div>
           

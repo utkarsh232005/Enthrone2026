@@ -15,7 +15,7 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
       [class.bg-dark-scrolled]="scrolled() || mobileMenuOpen()">
       <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
         <a routerLink="/" class="font-bold text-3xl tracking-wider text-white cursor-pointer font-['Teko',_sans_serif]">
-          ENTHRONE
+          ESS
         </a>
         <div class="hidden md:flex items-center gap-8 text-sm font-bold tracking-widest uppercase">
            <a routerLink="/" fragment="schedule" class="nav-link">Schedule</a>

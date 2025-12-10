@@ -59,6 +59,20 @@ export class EventStateService {
     );
   }
 
+  addParticipant(name: string, section: string): void {
+    this.participants.update(participants => {
+      const newId = participants.length > 0 ? Math.max(...participants.map(p => p.id)) + 1 : 1;
+      const newParticipant: Participant = { id: newId, name, section, points: 0 };
+      return [...participants, newParticipant];
+    });
+  }
+
+  removeParticipant(participantId: number): void {
+    this.participants.update(participants => 
+      participants.filter(p => p.id !== participantId)
+    );
+  }
+
   updateParticipantPoints(participantId: number, points: number): void {
     this.participants.update(participants =>
       participants.map(p => p.id === participantId ? { ...p, points } : p)
