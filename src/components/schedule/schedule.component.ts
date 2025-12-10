@@ -185,7 +185,7 @@ export class ScheduleComponent {
     {
       day: 1,
       title: 'Competition Day',
-      date: 'Monday, October 28th',
+      date: 'Monday, January 20th',
       events: [
         { 
           time: '10:00 AM',
@@ -210,7 +210,7 @@ export class ScheduleComponent {
     {
       day: 2,
       title: 'Traditional Day',
-      date: 'Tuesday, October 29th',
+      date: 'Tuesday, January 21st',
       events: [
         { 
           time: 'All Day',
@@ -235,7 +235,7 @@ export class ScheduleComponent {
     {
       day: 3,
       title: 'Culture Night',
-      date: 'Wednesday, October 30th',
+      date: 'Wednesday, January 22nd',
       events: [
         { 
           time: '06:00 PM',

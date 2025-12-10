@@ -14,14 +14,14 @@ interface TimeLeft {
   imports: [CommonModule],
   template: `
     @if(isLive()) {
-      <div class="text-3xl font-bold text-[var(--accent-saffron)] tracking-widest uppercase font-['Teko',_sans-serif]">
+      <div class="text-3xl font-bold text-[var(--accent-saffron)] tracking-widest uppercase font-['Teko',_sans_serif]">
         Event is Live!
       </div>
     } @else {
       <div class="flex justify-center items-center gap-4 md:gap-8">
         @for (unit of timeUnits; track unit.label) {
           <div class="text-center">
-            <div class="text-5xl md:text-7xl font-bold text-[var(--text-light)] font-['Teko',_sans-serif]">
+            <div class="text-5xl md:text-7xl font-bold text-[var(--text-light)] font-['Teko',_sans_serif]">
               {{ timeLeft()[unit.key] | number:'2.0-0' }}
             </div>
             <div class="mt-0 text-sm md:text-base font-semibold uppercase text-[var(--accent-saffron)] tracking-widest">{{ unit.label }}</div>
@@ -33,7 +33,7 @@ interface TimeLeft {
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class CountdownComponent implements OnInit, OnDestroy {
-  private readonly eventDate = new Date('2024-10-28T09:00:00');
+  private readonly eventDate = new Date('2025-01-20T09:00:00');
   private intervalId?: number;
 
   timeLeft = signal<TimeLeft>({ days: 0, hours: 0, minutes: 0, seconds: 0 });

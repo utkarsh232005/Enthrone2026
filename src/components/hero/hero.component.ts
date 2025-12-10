@@ -16,7 +16,7 @@ import { CountdownComponent } from '../countdown/countdown.component';
         <div class="flex items-center gap-4 text-sm md:text-base font-semibold text-[var(--text-light)] tracking-widest uppercase mb-4 bg-black/30 px-4 py-2 rounded-full backdrop-blur-sm border border-white/10 animate-fade-in-up" style="animation-delay: 0.2s;">
           <span>DEPT OF ECS</span>
           <span class="w-2 h-2 bg-[var(--accent-saffron)] rounded-full animate-pulse"></span>
-          <span>OCT 28-30</span>
+          <span>JAN 20-23</span>
         </div>
 
         <!-- Main Title -->

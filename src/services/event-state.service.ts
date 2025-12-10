@@ -41,7 +41,7 @@ export class EventStateService {
 
   // --- AUTHENTICATION ---
   login(secretKey: string): boolean {
-    if (secretKey === 'ENTHRONE2024') {
+    if (secretKey === 'ENTHRONE2025') {
       this.isAuthenticated.set(true);
       return true;
     }
